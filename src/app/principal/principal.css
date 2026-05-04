@@ -1,0 +1,44 @@
+.setaGrande {
+  font-size: 80px;
+  width: 100px;
+  position: relative;
+  left: 25%;
+  border-radius: 100%;
+  border: none;
+
+  background: rgba(0,0,0,0.3);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+  top: 50%;
+  transform: translateY(-50%);
+
+}
+
+.setaGrande:hover {
+  background: rgba(236, 3, 3, 0.81);
+}
+.esquerda {
+  left: 10px;
+}
+
+.direita {
+  right: 40%;
+}
+
+h1 {
+  text-align:center;
+  margin-top: 20px;
+}
+.container-imagem {
+  position: relative;
+  left: 35%;
+  top: 60px;
+  display: inline-block;
+}
+
+.container-imagem img {
+  width: 500px;
+  display: block;
+}
